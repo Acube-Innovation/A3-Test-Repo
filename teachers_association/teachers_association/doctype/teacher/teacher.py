@@ -3,7 +3,11 @@
 
 # import frappe
 from frappe.model.document import Document
+from frappe.model.naming import make_autoname
 
 
 class Teacher(Document):
-	pass
+
+    def before_insert(self):
+        if not self.membership_number:
+            self.membership_number = make_autoname("TAM-.#####")

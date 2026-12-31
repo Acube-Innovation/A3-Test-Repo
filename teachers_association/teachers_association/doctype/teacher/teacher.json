@@ -12,7 +12,9 @@
   "phone",
   "school",
   "designation",
-  "membership_status"
+  "membership_status",
+  "membership_number",
+  "membership_type"
  ],
  "fields": [
   {
@@ -48,13 +50,28 @@
    "fieldtype": "Select",
    "label": "Membership Status",
    "options": "Pending\nActive\nInactive"
+  },
+  {
+   "fieldname": "membership_number",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Membership Number",
+   "read_only": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "membership_type",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Membership Type",
+   "options": "Membership Type"
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "link_display_mode": "Search",
  "links": [],
- "modified": "2026-12-31 16:02:06.460730",
+ "modified": "2026-12-31 16:31:39.545261",
  "modified_by": "Administrator",
  "module": "Teachers Association",
  "name": "Teacher",
